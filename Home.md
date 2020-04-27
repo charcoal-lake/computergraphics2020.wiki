@@ -1,5 +1,5 @@
-#Computer Graphics, 2020
-#Project5 Robot Dance
+# Computer Graphics, 2020
+# Project5 Robot Dance
 
 ***
 
